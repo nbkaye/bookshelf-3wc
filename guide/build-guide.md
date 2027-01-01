@@ -99,6 +99,8 @@ I did not record the stain, the sealer over the veneer or the number of coats. T
 
 ![Finished speaker, front view](../photos/finished-speaker-front.jpg)
 
+![Finished speaker, showing the front and side veneer](../photos/finished-speaker-angle.jpg)
+
 I did not record the amount of batting or the position of the board inside the cabinet.
 
 ## What I would tell the next builder
