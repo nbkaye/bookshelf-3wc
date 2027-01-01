@@ -4,7 +4,7 @@ How I built a pair of Troels Gravesen's **Bookshelf-3WC** speakers: CNC-cut birc
 
 **[Open the step-by-step crossover guide](https://nbkaye.github.io/bookshelf-3wc/crossover/)**. It shows the board being built one part at a time beside the circuit, then every meter test. It works in any browser.
 
-![Finished speaker](photos/finished-speaker-front.jpg)
+![Finished speaker on the bookshelf](photos/finished-speaker-on-shelf.jpg)
 
 **The speaker is Troels Gravesen's design.** Read [his Bookshelf-3WC page](http://www.troelsgravesen.dk/BOOKSHELF-3WC.htm) first, and buy the kit from [Jantzen Audio](https://jantzen-audio.com/diy-kits/). This repository records how one pair was built. It does not replace his instructions.
 

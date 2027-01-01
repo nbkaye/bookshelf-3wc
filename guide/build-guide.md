@@ -97,7 +97,7 @@ I did not record the stain, the sealer over the veneer or the number of coats. T
 5. Measure at the rear terminals before connecting an amplifier.
 6. Screw in the drivers.
 
-![Finished speaker on the shelf](../photos/finished-speaker-on-shelf.jpg)
+![Finished speaker, front view](../photos/finished-speaker-front.jpg)
 
 I did not record the amount of batting or the position of the board inside the cabinet.
 
